@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pashuvaidya</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.5;
+    }
+
+    /* Hero Section */
+    .image {
+      background: url("animals.png") no-repeat center center;
+      background-size: cover;
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .image h1 {
+      font-size: 8vw; /* responsive */
+      color: white;
+      margin-bottom: 2rem;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+
+    .button-container {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      min-width: 200px;
+      padding: 1rem 2rem;
+      border-radius: 15px;
+      background-color: lightblue;
+      font-size: 1.2rem;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.2s ease;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* Forms */
+    form {
+      background: linear-gradient(to bottom right, green, white, red);
+      text-align: center;
+      padding: 2rem;
+      margin: 2rem auto;
+      border-radius: 12px;
+      max-width: 700px;
+      width: 90%;
+    }
+
+    .form2 {
+      background: linear-gradient(to bottom right, green, lightgreen, lightblue);
+    }
+
+    form h1 {
+      margin-bottom: 1rem;
+      font-size: 2rem;
+    }
+
+    label {
+      font-weight: bold;
+      font-size: 1.2rem;
+      display: block;
+      margin-top: 1rem;
+    }
+
+    input {
+      width: 80%;
+      max-width: 400px;
+      padding: 10px;
+      margin-top: 0.5rem;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      background-color: burlywood;
+      font-size: 1rem;
+    }
+
+    input[type="radio"] {
+      width: auto;
+      margin-left: 10px;
+    }
+
+    button {
+      margin-top: 1.5rem;
+      padding: 0.7rem 2rem;
+      border-radius: 6px;
+      border: none;
+      background-color: rgb(39, 211, 159);
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: rgb(29, 170, 128);
+    }
+
+    /* Info Sections */
+    .details, .info, .add {
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .details {
+      background-color: rgb(247, 178, 171);
+    }
+
+    .info {
+      background-color: lightgreen;
+    }
+
+    .add {
+      background-color: rgb(188, 241, 188);
+    }
+
+    .card-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 2rem;
+      margin-top: 1.5rem;
+    }
+
+    .card {
+      flex: 1 1 200px;
+      max-width: 250px;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .card h2, .card h3 {
+      margin-top: 0.5rem;
+      font-size: 1.3rem;
+    }
+
+    .card p {
+      font-size: 1rem;
+      margin-top: 0.5rem;
+    }
+
+    @media (max-width: 600px) {
+      .image h1 {
+        font-size: 12vw;
+      }
+
+      .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <div class="image">
+    <h1>WELCOME TO PASHUVAIDYA</h1>
+    <div class="button-container">
+      <button class="btn">Doctor</button>
+      <button class="btn">Client</button>
+    </div>
+  </div>
+
+  <!-- Doctor Registration -->
+  <form>
+    <h1>Registration For Doctors</h1>
+    <label for="doc-name">Name:</label>
+    <input type="text" id="doc-name">
+
+    <label for="doc-email">Email Id:</label>
+    <input type="email" id="doc-email">
+
+    <label>Select your gender:</label>
+    <input type="radio" id="male-doc" name="doc-gender" value="male"><label for="male-doc">Male</label>
+    <input type="radio" id="female-doc" name="doc-gender" value="female"><label for="female-doc">Female</label>
+
+    <label for="specialisation">Specialisation:</label>
+    <input type="text" id="specialisation">
+
+    <label for="file">Upload your <b>DRUG LICENSE</b> certificate:</label>
+    <input type="file" id="file" name="file">
+
+    <button type="submit">Register</button>
+  </form>
+
+  <!-- Doctor Details Section -->
+  <div class="details">
+    <div class="card-container">
+      <div class="card">
+        <img src="home.jpg" alt="home">
+        <h2>Home</h2>
+        <p>Detail info of the consultant</p>
+      </div>
+      <div class="card">
+        <img src="notification.jpg" alt="notification">
+        <h2>Request</h2>
+        <p>A request is not a demand, it’s an invitation to kindness</p>
+      </div>
+      <div class="card">
+        <img src="certificates.jpg" alt="certificates">
+        <h2>Certificates</h2>
+        <p>This certificate honours dedication to healing and service for animals</p>
+      </div>
+      <div class="card">
+        <img src="wallet.jpg" alt="wallet">
+        <h2>Wallet</h2>
+        <p>Every transaction of money carries trust; every reward carries effort.</p>
+      </div>
+      <div class="card">
+        <img src="setttings.jpg" alt="settings">
+        <h2>Settings</h2>
+        <p>Well defined settings</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Client Registration -->
+  <form class="form2">
+    <h1>Registration for Client</h1>
+    <label for="client-name">Name:</label>
+    <input type="text" id="client-name">
+
+    <label for="client-email">Email Id:</label>
+    <input type="email" id="client-email">
+
+    <label>Select your gender:</label>
+    <input type="radio" id="male-client" name="client-gender" value="male"><label for="male-client">Male</label>
+    <input type="radio" id="female-client" name="client-gender" value="female"><label for="female-client">Female</label>
+
+    <label for="pet">Pet Animal:</label>
+    <input type="text" id="pet">
+
+    <button type="submit">Register</button>
+  </form>
+
+  <!-- Client Info Section -->
+  <div class="info">
+    <div class="card-container">
+      <div class="card">
+        <img src="account.jpg" alt="account">
+        <h2>Account Info</h2>
+        <p>Personalized information available</p>
+      </div>
+      <div class="card">
+        <img src="consultant.jpg" alt="consultant">
+        <h2>Consultant</h2>
+        <p>Guiding care saving animal lives</p>
+      </div>
+      <div class="card">
+        <img src="aiboot.jpg" alt="AI bot">
+        <h2>AI Bot</h2>
+        <p>An AI chatbot is not a doctor but it can guide you towards better health preferences</p>
+      </div>
+      <div class="card">
+        <img src="shopping - Copy.jpg" alt="shopping">
+        <h2>Shopping</h2>
+        <p>Your animal’s health, our priority – purchase medicine at one stop</p>
+      </div>
+      <div class="card">
+        <img src="setting.jpg" alt="settings">
+        <h2>Settings</h2>
+        <p>Well defined settings</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Choose Us Section -->
+  <div class="add">
+    <h2 style="font-family:cursive">Why Choose Us</h2>
+    <div class="card-container">
+      <div class="card">
+        <img src="camera.jpg" alt="AI Detection">
+        <h3>AI Image Detection</h3>
+      </div>
+      <div class="card">
+        <img src="delivery.jpg" alt="Home Delivery">
+        <h3>Home Delivery</h3>
+      </div>
+      <div class="card">
+        <img src="cdoc.jpg" alt="Certified Doctors">
+        <h3>Certified Doctors</h3>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
